@@ -10,10 +10,10 @@ Lets you choose which weapons should bypass Better Combat and use their original
 
 You can rebind both keys in the Controls settings.
 
-### Available on
-
-[![MODRINTH](https://img.shields.io/badge/MODRINTH-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white&labelColor=000000)](https://modrinth.com/mod/better-selective-combat)
-[![CURSEFORGE](https://img.shields.io/badge/CURSEFORGE-F16436?style=for-the-badge&logo=curseforge&logoColor=white&labelColor=000000)](https://www.curseforge.com/minecraft/mc-mods/better-selective-combat)
+<p align="center">
+  <a href="https://modrinth.com/mod/better-selective-combat"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/modrinth_vector.svg" height="40" alt="Available on Modrinth" /></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-selective-combat"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/curseforge_vector.svg" height="40" alt="Available on CurseForge" /></a>
+</p>
 
 </div>
 
