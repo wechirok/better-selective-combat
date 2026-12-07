@@ -2,6 +2,16 @@
 
 <div align="center">
 
+<p align="center">
+  <a href="https://fabricmc.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/cozy/supported/fabric_vector.svg" height="44" alt="Available for Fabric" /></a>
+  <a href="https://files.minecraftforge.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/cozy/supported/forge_vector.svg" height="44" alt="Available for Forge" /></a>
+  <a href="https://neoforged.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/cozy/supported/neoforge_vector.svg" height="44" alt="Available for NeoForge" /></a>
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/wechirok"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/cozy/donate/kofi-singular_vector.svg" height="44" alt="Support me on Ko-fi" /></a>
+</p>
+
 Lets you choose which weapons should bypass Better Combat and use their original combat behavior instead.
 
 ### Use `.` to toggle Better Combat!
@@ -13,12 +23,6 @@ You can rebind both keys in the Controls settings.
 <p align="center">
   <a href="https://modrinth.com/mod/better-selective-combat"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/modrinth_vector.svg" height="40" alt="Available on Modrinth" /></a>
   <a href="https://www.curseforge.com/minecraft/mc-mods/better-selective-combat"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/curseforge_vector.svg" height="40" alt="Available on CurseForge" /></a>
-</p>
-
-<p align="center">
-  <a href="https://fabricmc.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/fabric_vector.svg" height="32" alt="Available for Fabric" /></a>
-  <a href="https://files.minecraftforge.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/forge_vector.svg" height="32" alt="Available for Forge" /></a>
-  <a href="https://neoforged.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/neoforge_vector.svg" height="32" alt="Available for NeoForge" /></a>
 </p>
 
 </div>
