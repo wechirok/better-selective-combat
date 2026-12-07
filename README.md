@@ -15,6 +15,12 @@ You can rebind both keys in the Controls settings.
   <a href="https://www.curseforge.com/minecraft/mc-mods/better-selective-combat"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/curseforge_vector.svg" height="40" alt="Available on CurseForge" /></a>
 </p>
 
+<p align="center">
+  <a href="https://fabricmc.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/fabric_vector.svg" height="32" alt="Available for Fabric" /></a>
+  <a href="https://files.minecraftforge.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/forge_vector.svg" height="32" alt="Available for Forge" /></a>
+  <a href="https://neoforged.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/neoforge_vector.svg" height="32" alt="Available for NeoForge" /></a>
+</p>
+
 </div>
 
 ## Multiplayer commands
